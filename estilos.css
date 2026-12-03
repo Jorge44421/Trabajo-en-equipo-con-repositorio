@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: #0b1120;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+/* Cabecera */
+.cabecera {
+    background-color: #091534;
+    border-bottom: 2px solid #2563eb;
+    padding: 3.5rem 1rem;
+    text-align: center;
+}
+
+.cabecera h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.cabecera p {
+    font-size: 1.05rem;
+    color: #94a3b8;
+}
+
+/* Contenido principal */
+main {
+    padding: 2.5rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.bloque {
+    background-color: #131c31;
+    padding: 1.8rem;
+    border-radius: 8px;
+    border: 1px solid #1e293b;
+}
+
+.bloque h2 {
+    color: #60a5fa;
+    font-size: 1.35rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid #27354f;
+}
+
+/* Lista */
+.lista-clasificacion {
+    margin-top: 1rem;
+    padding-left: 1.25rem;
+}
+
+.lista-clasificacion li {
+    margin-bottom: 0.5rem;
+    color: #cbd5e1;
+}
+
+/* Cuadrícula de datos */
+.cuadricula-datos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.celda-dato {
+    background-color: #0f172a;
+    padding: 1.2rem;
+    border-radius: 6px;
+    border: 1px solid #1e293b;
+}
+
+.celda-dato h3 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #94a3b8;
+    margin-bottom: 0.3rem;
+}
+
+.celda-dato p {
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: #f8fafc;
+}
+
+/* Pie de página */
+.pie-pagina {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #070c18;
+    color: #64748b;
+    font-size: 0.875rem;
+    border-top: 1px solid #1e293b;
+    margin-top: 2rem;
+}
