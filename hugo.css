@@ -1,0 +1,63 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial;
+    margin: 0;
+}
+
+/* Cabecera */
+header {
+    background-color: #35105c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Menu */
+nav {
+    background-color: #57258a;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Contenido */
+main {
+    width: 80%;
+    margin: auto;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #57258a;
+}
+
+p {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Pie de pagina */
+footer {
+    background-color: #35105c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+}
